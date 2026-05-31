@@ -1,0 +1,28 @@
+{
+  "findings": [
+    {
+      "titulo": "SQL Injection no endpoint de login",
+      "severidade": "critico",
+      "ativo": "api-auth /v1/login",
+      "evidencia": "parametro 'usuario' concatenado diretamente na query"
+    },
+    {
+      "titulo": "Dependencia com CVE conhecida (lib desatualizada)",
+      "severidade": "alto",
+      "ativo": "servico-pagamentos",
+      "evidencia": "biblioteca de serializacao em versao vulneravel"
+    },
+    {
+      "titulo": "Cookie de sessao sem flag HttpOnly",
+      "severidade": "medio",
+      "ativo": "portal-web",
+      "evidencia": "Set-Cookie sem HttpOnly nem Secure"
+    },
+    {
+      "titulo": "Cabecalho Content-Security-Policy ausente",
+      "severidade": "baixo",
+      "ativo": "portal-web",
+      "evidencia": "resposta HTTP sem CSP"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# Credenciais e segredos
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+*.egg-info/
+
+# ADK
+.adk/
